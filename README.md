@@ -1,1 +1,1 @@
-# MNHS-EVoting-System
+Phase 1 public homepage preview. Open index.html using a local server. Replace placeholder school logo and assets/images/school-building.jpg with authorized school images. No real voting or authentication is enabled.
