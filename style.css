@@ -1,1 +1,469 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f3f2fc;color:#17164b;font-family:system-ui,sans-serif}header{background:#21145d;color:white;padding:14px max(4%,calc((100% - 1200px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none}.brand small{display:block}.logo{width:48px;height:48px;border:2px solid #f5ce68;border-radius:50%;display:grid;place-items:center;font-weight:800}nav{display:flex;align-items:center;gap:24px}nav a{color:white;text-decoration:none}button{cursor:pointer;font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 20px}main{max-width:1200px;margin:auto}.hero{min-height:480px;padding:55px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px;color:white;background:linear-gradient(115deg,#121c48eF,#312078dd),url('../assets/images/school-building.jpg') center/cover;border-radius:0 0 35px 35px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:8px;background:#f5ce68}.hero h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,90px);line-height:1.05;margin:20px 0}.hero em{color:#ffdc75;font-style:normal}.hero h2{font-size:22px}.hero p{max-width:450px}.badge{font-size:12px;letter-spacing:2px}.primary{background:#5735d5;color:white}.school{width:230px;height:230px;flex-shrink:0;border-radius:50%;border:5px solid #f5ce68;background:#fff;color:#21145d;display:grid;place-content:center;text-align:center;box-shadow:0 10px 40px #17143c66}.school span{font-size:70px;font-weight:800}.school small{font-size:10px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 4%}.features article{display:flex;gap:14px;align-items:center;background:white;padding:20px;border:1px solid #ddd9f5;border-radius:14px}.features i,.empty i{font-size:32px;color:#5735d5;font-style:normal}.features small{display:block;color:#555578}section:not(.hero):not(.features){padding:30px 4%}h2{margin-bottom:6px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.candidate,.empty{background:white;padding:22px;border:1px solid #ddd9f5;border-radius:16px}.candidate .avatar{width:64px;height:64px;border-radius:50%;background:#e8e2ff;color:#5735d5;display:grid;place-items:center;font-weight:800}.candidate h3{margin-bottom:4px}.candidate p{color:#555578}.empty{text-align:center}footer{background:#21145d;color:white;padding:24px 4%;font-size:13px}footer span{float:right}dialog{border:0;border-radius:18px;padding:30px;max-width:400px;color:#17164b}dialog::backdrop{background:#100b35aa}@media(max-width:700px){header{flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:6px;font-size:13px}nav button{padding:8px 12px}.hero{min-height:auto;flex-direction:column;align-items:flex-start;padding:42px 5%}.school{width:140px;height:140px;align-self:center}.school span{font-size:40px}.features,.grid{grid-template-columns:1fr}footer span{display:block;float:none;margin-top:8px}}
+/* ========================================
+   MNHS SSG E-VOTING SYSTEM
+   ======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #21145d;
+    --dark: #121c48;
+    --purple: #5735d5;
+    --gold: #f5ce68;
+    --light: #f3f2fc;
+    --text: #17164b;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--light);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+button {
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 20px;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 14px max(4%, calc((100% - 1200px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.brand b {
+    font-size: 15px;
+}
+
+.brand small {
+    display: block;
+    color: #ddd7ff;
+    font-size: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+nav button {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* MAIN */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 500px;
+    padding: 55px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    color: white;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            #5735d5 0%,
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #121c48,
+            #21145d
+        );
+
+    border-radius: 0 0 35px 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: var(--gold);
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 7vw, 90px);
+    line-height: 1.05;
+    margin: 20px 0;
+}
+
+.hero em {
+    color: #ffdc75;
+    font-style: normal;
+}
+
+.hero h2 {
+    font-size: 22px;
+}
+
+.hero p {
+    max-width: 450px;
+    color: #e5e1ff;
+    line-height: 1.7;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.primary {
+    background: var(--purple);
+    color: white;
+    box-shadow: 0 8px 25px #0003;
+}
+
+.primary:hover {
+    background: #6847e8;
+}
+
+/* SCHOOL LOGO PLACEHOLDER */
+
+.school {
+    width: 230px;
+    height: 230px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 5px solid var(--gold);
+    background: white;
+    color: var(--navy);
+    display: grid;
+    place-content: center;
+    text-align: center;
+    box-shadow: 0 10px 40px #17143c66;
+}
+
+.school span {
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.school small {
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* ELECTION INFORMATION */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 4%;
+}
+
+.features article {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd9f5;
+    border-radius: 16px;
+    transition: 0.25s ease;
+}
+
+.features article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px #21145d12;
+}
+
+.features b {
+    display: block;
+}
+
+.features small {
+    display: block;
+    color: #555578;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+.features i,
+.empty i {
+    font-size: 32px;
+    color: var(--purple);
+    font-style: normal;
+}
+
+/* CONTENT SECTIONS */
+
+section:not(.hero):not(.features) {
+    padding: 30px 4%;
+}
+
+section h2 {
+    margin-bottom: 6px;
+}
+
+section > p {
+    color: #555578;
+    line-height: 1.6;
+}
+
+/* CANDIDATES */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.candidate {
+    background: white;
+    padding: 22px;
+    border: 1px solid #ddd9f5;
+    border-radius: 18px;
+    transition: 0.25s ease;
+}
+
+.candidate:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #21145d15;
+}
+
+.candidate .avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #e8e2ff;
+    color: var(--purple);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.candidate h3 {
+    margin-bottom: 4px;
+}
+
+.candidate b {
+    color: var(--purple);
+    font-size: 14px;
+}
+
+.candidate p {
+    color: #555578;
+    margin-bottom: 0;
+}
+
+/* ELECTION RESULTS */
+
+.empty {
+    background: white;
+    padding: 30px 22px;
+    border: 1px solid #ddd9f5;
+    border-radius: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.empty h3 {
+    margin-bottom: 8px;
+}
+
+.empty p {
+    color: #555578;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    padding: 24px 4%;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+footer span {
+    float: right;
+    color: #ddd7ff;
+}
+
+/* LOGIN PREVIEW */
+
+dialog {
+    width: calc(100% - 40px);
+    max-width: 420px;
+    border: 0;
+    border-radius: 20px;
+    padding: 30px;
+    color: var(--text);
+    box-shadow: 0 20px 60px #100b3555;
+}
+
+dialog::backdrop {
+    background: #100b35aa;
+    backdrop-filter: blur(4px);
+}
+
+dialog h2 {
+    margin-top: 0;
+}
+
+dialog p {
+    color: #555578;
+    line-height: 1.7;
+}
+
+dialog button {
+    background: var(--purple);
+    color: white;
+    width: 100%;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-wrap: wrap;
+        padding: 15px 4%;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 6px;
+        font-size: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    nav button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 42px 5%;
+    }
+
+    .hero h1 {
+        font-size: clamp(45px, 10vw, 65px);
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .school {
+        width: 140px;
+        height: 140px;
+        align-self: center;
+        border-width: 4px;
+    }
+
+    .school span {
+        font-size: 40px;
+    }
+
+    .school small {
+        font-size: 8px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer span {
+        display: block;
+        float: none;
+        margin-top: 8px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
+}
