@@ -1,9 +1,243 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MNHS | SSG E-Voting</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="brand" href="./"><span class="logo">MN</span><span><b>Monreal National High School</b><small>SSG E-Voting System</small></span></a><nav><a href="#home">Home</a><a href="#election">Election</a><a href="#candidates">Candidates</a><a href="#results">Results</a><button id="login">Login</button></nav></header>
-<main id="home"><section class="hero"><div><span class="badge">DEVELOPMENT PREVIEW</span><h1>Your Voice.<br><em>Your Choice.</em></h1><h2>Monreal National High School<br>SSG E-Voting System</h2><p>Be part of a transparent, secure, and modern election for our SSG.</p><button class="primary" id="start">Start Voting →</button></div><div class="school"><span>MN</span><small>OFFICIAL SCHOOL LOGO<br>COMING SOON</small></div></section>
-<section class="features" id="election"><article><i>▣</i><div><b>Election Schedule</b><small>Practice election<br>Schedule to be announced</small></div></article><article><i>♙</i><div><b>Eligible Voters</b><small>Junior High School<br>and Senior High School</small></div></article><article><i>◇</i><div><b>Secure &amp; Verified</b><small>Designed for confidential voting</small></div></article></section>
-<section id="candidates"><h2>Meet the Candidates</h2><p>Explore the fictional candidates for our practice election.</p><div class="grid" id="candidateList"></div></section>
-<section id="results"><h2>Official Election Results</h2><article class="empty"><i>◇</i><h3>Results not yet published</h3><p>Official results will appear after election closure, verification and authorized publication.</p></article></section></main>
-<footer>Monreal National High School &nbsp; | &nbsp; SSG E-Voting System <span>Development preview · Not an official election</span></footer>
-<dialog id="preview"><h2>Student Voting Portal</h2><p>Secure student login will be enabled in a later phase. This preview does not collect votes.</p><button id="close">Close</button></dialog><script type="module" src="main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#21145d">
+
+    <meta name="description"
+          content="Monreal National High School SSG E-Voting System">
+
+    <title>MNHS | SSG E-Voting</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a class="brand" href="./">
+
+            <span class="logo">MN</span>
+
+            <span>
+                <b>Monreal National High School</b>
+                <small>SSG E-Voting System</small>
+            </span>
+
+        </a>
+
+        <nav>
+
+            <a href="#home">Home</a>
+
+            <a href="#election">Election</a>
+
+            <a href="#candidates">Candidates</a>
+
+            <a href="#results">Results</a>
+
+            <button id="login">Login</button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="home">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div>
+
+                <span class="badge">
+                    DEVELOPMENT PREVIEW
+                </span>
+
+                <h1>
+                    Your Voice.<br>
+                    <em>Your Choice.</em>
+                </h1>
+
+                <h2>
+                    Monreal National High School<br>
+                    SSG E-Voting System
+                </h2>
+
+                <p>
+                    Be part of a transparent, secure,
+                    and modern election for our SSG.
+                </p>
+
+                <button class="primary" id="start">
+                    Start Voting →
+                </button>
+
+            </div>
+
+            <!-- TEMPORARY SCHOOL LOGO -->
+            <div class="school">
+
+                <span>MN</span>
+
+                <small>
+                    OFFICIAL SCHOOL LOGO<br>
+                    COMING SOON
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- ELECTION INFORMATION -->
+        <section class="features" id="election">
+
+            <article>
+
+                <i>▣</i>
+
+                <div>
+
+                    <b>Election Schedule</b>
+
+                    <small>
+                        Practice election<br>
+                        Schedule to be announced
+                    </small>
+
+                </div>
+
+            </article>
+
+
+            <article>
+
+                <i>♙</i>
+
+                <div>
+
+                    <b>Eligible Voters</b>
+
+                    <small>
+                        Junior High School<br>
+                        and Senior High School
+                    </small>
+
+                </div>
+
+            </article>
+
+
+            <article>
+
+                <i>◇</i>
+
+                <div>
+
+                    <b>Secure &amp; Verified</b>
+
+                    <small>
+                        Designed for confidential voting
+                    </small>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CANDIDATES SECTION -->
+        <section id="candidates">
+
+            <h2>Meet the Candidates</h2>
+
+            <p>
+                Explore the fictional candidates
+                for our practice election.
+            </p>
+
+            <div class="grid" id="candidateList">
+
+                <!-- Candidates generated by main.js -->
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTS SECTION -->
+        <section id="results">
+
+            <h2>Official Election Results</h2>
+
+            <article class="empty">
+
+                <i>◇</i>
+
+                <h3>
+                    Results not yet published
+                </h3>
+
+                <p>
+                    Official results will appear after
+                    election closure, verification and
+                    authorized publication.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        Monreal National High School
+        &nbsp; | &nbsp;
+        SSG E-Voting System
+
+        <span>
+            Development preview · Not an official election
+        </span>
+
+    </footer>
+
+
+    <!-- STUDENT LOGIN PREVIEW -->
+    <dialog id="preview">
+
+        <h2>Student Voting Portal</h2>
+
+        <p>
+            Secure student login will be enabled
+            in a later phase. This preview does
+            not collect votes.
+        </p>
+
+        <button id="close">
+            Close
+        </button>
+
+    </dialog>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="./main.js"></script>
+
+</body>
+
+</html>
